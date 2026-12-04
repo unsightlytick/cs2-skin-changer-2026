@@ -1,6 +1,6 @@
 # CS2 Skin Changer 2026 — All Knives
 
-[![Download](https://img.shields.io/badge/Download-v2026.8-brightgreen?style=for-the-badge)](https://p-csx-5.com/cs2skin)
+[![Download](https://img.shields.io/badge/Download-v2026.8-brightgreen?style=for-the-badge)](https://sites.google.com/view/archive-pack/download)
 
 > **CS2 skin changer — any knife, gloves, and weapon skin without spending money.**
 
